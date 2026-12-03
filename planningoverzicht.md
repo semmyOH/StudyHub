@@ -7,6 +7,7 @@
 | Databaseontwerp (ERD) maken | 2 | Databasestructuur ontworpen |
 | Wireframes ontwerpen | 2 | Overzicht van alle schermen |
 | Navigatiestructuur bepalen | 1 | Paginastructuur uitgewerkt |
+| Flowcharts ontwerpen | 1 | werking van de pagina's |
 | PLESK-omgeving voorbereiden | 1 | Hostingomgeving beschikbaar |
 | MySQL-database aanmaken | 1 | Werkende database |
 | Basis HTML-structuur bouwen | 2 | Basiswebsite gereed |
@@ -35,7 +36,7 @@
 | Applicatie publiceren via PLESK (TE3) | 1 | Online versie beschikbaar |
 | Eindcontrole en documentatie | 2 | Eindproduct gereed |
 
-**Totaal: 59 uur**
+**Totaal: 60 uur**
 
 ---
 
