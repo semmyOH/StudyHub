@@ -1,8 +1,14 @@
 <?php
 
-if (isset($_POST['login'])) {
-    echo "knop werkt";
+if (isset($_POST["Login"])) {
+    
+    $gebruikersnaam = $_POST["gebruikersnaam"];
+    $wachtwoord = $_POST["wachtwoord"];
+
+    echo "Gebruikersnaam: " . $gebruikersnaam . "<br>";
+    echo "Wachtwoord: " . $wachtwoord;
 }
+
 ?>
 
 <form action = "<?php echo htmlspecialchars($_SERVER["PHP_SELF"]); ?>" method = "post">
@@ -15,6 +21,6 @@ if (isset($_POST['login'])) {
         <input type = "password" name = "wachtwoord" id = "wachtwoord" required>
     </div>
     <section style = "margin-left:2rem;">
-        <button type = "submit" name = "login">Login</button>
+        <button type = "submit" name = "Login">Login</button>
     </section>
 </form>    
